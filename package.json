@@ -1,0 +1,42 @@
+{
+  "name": "clickambassador-quickstart-nextjs",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Click Ambassador quickstart for Next.js: a small App Router app that lists a business's campaigns and applicants and approves one with a server action",
+  "license": "MIT",
+  "author": "Click Ambassador (https://clickambassador.com)",
+  "homepage": "https://clickambassador.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clickambassador/quickstart-nextjs.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "mock": "node mock/server.mjs",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@clickambassador/sdk": "^0.1.0",
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  }
+}
