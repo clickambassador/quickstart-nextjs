@@ -25,7 +25,7 @@
     "test": "node --import tsx --test test/*.test.ts"
   },
   "dependencies": {
-    "@clickambassador/sdk": "^0.1.0",
+    "@clickambassador/sdk": "^0.1.9",
     "next": "^16.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
